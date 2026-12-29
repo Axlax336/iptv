@@ -1,1474 +1,1474 @@
 #EXTM3U
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/dsdq.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/zbdq2.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/zbdq1.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/zbdq3.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/zbdq4.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/zbdq5.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/jsbv1.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/zbdq6.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/zbdq7.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://play.kankanlive.com/live/1720408280309109.m3u8
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 rtmp://play.kankanlive.com/live/1720408280309109
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://gbds.chiznews.com:8037/live/wjsh.m3u8
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-1
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://gbds.chiznews.com:8037/live/wjsh.flv
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视" http-referer="http://www.yyrtv.com/" http-user-agent="Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/99.0.4844.84Safari/537.36HBPC/12.1.3.306",CCTV-1
 #EXTVLCOPT:http-referrer=http://www.yyrtv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/99.0.4844.84Safari/537.36HBPC/12.1.3.306
 http://121.199.48.54/live1/hnyitv.m3u8?id=hnyitv3&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1HD
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视" http-user-agent="Mozilla",CCTV-1
 #EXTVLCOPT:http-user-agent=Mozilla
 http://121.199.48.54/live1/hoge.m3u8?ip=hnldtv&id=8&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-#EXTVLCOPT:http-referrer=https://vod.cctv.cn/
-https://livealiop-finance.cctv.cn/hls/CCTV28bee868714f04ea2af79947bb9b46fc3H/playlist.m3u8
-#EXTINF:-1 group-title="央视",CCTV-2HD
-#EXTVLCOPT:http-referrer=https://vod.cctv.cn/
-http://121.199.48.54/live1/cctv2.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
-http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2HD
-http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-3HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
-http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4HD
-http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
-http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7HD
-http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
-http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9HD
-http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
-http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10HD
-http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-11HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12HD
-http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
-http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13HD
-http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-14HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-15HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-16HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17HD
-http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/dsdq.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-5+HD
-#EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
-http://media.hndyjyfw.gov.cn/live/jz-cctv-5-plus/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-4中文国际欧洲
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4o&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4中文国际欧洲
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4o&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4中文国际美洲
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4m&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4中文国际美洲
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4m&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",重温经典
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cwjd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",重温经典
-http://121.199.48.54/live1/dsdq.m3u8?id=cwjd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",重温经典
-http://121.199.48.54/live1/jsbv1.m3u8?id=cwjd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",重温经典
-http://hebcx.chinashadt.com:2036/live/10002.stream/playlist.m3u8
-#EXTINF:-1 group-title="轮播",成龙电影
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lbcl&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",成龙电影
-http://121.199.48.54/live1/dsdq.m3u8?id=lbcl&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",成龙电影
-http://121.199.48.54/live1/jsbv1.m3u8?id=lbcl&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",林正英影院
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lblzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",林正英影院
-http://121.199.48.54/live1/dsdq.m3u8?id=lblzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",林正英影院
-http://121.199.48.54/live1/jsbv1.m3u8?id=lblzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",周润发电影
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lbzrf&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",周润发电影
-http://121.199.48.54/live1/dsdq.m3u8?id=lbzrf&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",周润发电影
-http://121.199.48.54/live1/jsbv1.m3u8?id=lbzrf&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",周星驰电影
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lbzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",周星驰电影
-http://121.199.48.54/live1/dsdq.m3u8?id=lbzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",周星驰电影
-http://121.199.48.54/live1/jsbv1.m3u8?id=lbzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏电影
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lbssdy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏电影
-http://121.199.48.54/live1/dsdq.m3u8?id=lbssdy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏电影
-http://121.199.48.54/live1/jsbv1.m3u8?id=lbssdy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏动作
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lbssdz&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏动作
-http://121.199.48.54/live1/dsdq.m3u8?id=lbssdz&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏动作
-http://121.199.48.54/live1/jsbv1.m3u8?id=lbssdz&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏武侠
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lbsswx&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏武侠
-http://121.199.48.54/live1/dsdq.m3u8?id=lbsswx&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏武侠
-http://121.199.48.54/live1/jsbv1.m3u8?id=lbsswx&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏喜剧
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lbssxj&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏喜剧
-http://121.199.48.54/live1/dsdq.m3u8?id=lbssxj&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",邵氏喜剧
-http://121.199.48.54/live1/jsbv1.m3u8?id=lbssxj&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",周星驰
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hyzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",周星驰
-http://121.199.48.54/live1/jsbv1.m3u8?id=hyzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",林正英
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hylzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",林正英
-http://121.199.48.54/live1/jsbv1.m3u8?id=hylzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",陈翔六点半
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hycxldb&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="轮播",陈翔六点半
-http://121.199.48.54/live1/jsbv1.m3u8?id=hycxldb&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV16-4K超高清
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv164k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV16-4K超高清
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv164k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4K超高清
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4ka&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4K超高清
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4K超高清
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4ka&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4K超高清
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4K超高清
-#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
-http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4K超高清
-#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
-http://121.199.48.54/live1/cctvxw.m3u8?bt=1&id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4K超高清
-#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
-http://121.199.48.54/live1/cctvxw.m3u8?bt=0&id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4K超高清
-http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8K超高清
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv8k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-8K超高清
-http://121.199.48.54/live1/jsbv1.m3u8?id=cctv8k&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-怀旧剧场
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hjjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-怀旧剧场
-http://121.199.48.54/live1/jsbv1.m3u8?id=hjjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-第一剧场
-http://121.199.48.54/live1/jsbv2b.m3u8?id=dyjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-第一剧场
-http://121.199.48.54/live1/jsbv1.m3u8?id=dyjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-风云剧场
-http://121.199.48.54/live1/jsbv2b.m3u8?id=fyjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-风云剧场
-http://121.199.48.54/live1/jsbv1.m3u8?id=fyjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-风云音乐
-http://121.199.48.54/live1/jsbv2b.m3u8?id=fyyy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-风云音乐
-http://121.199.48.54/live1/jsbv1.m3u8?id=fyyy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-风云足球
-http://121.199.48.54/live1/jsbv2b.m3u8?id=fyzq&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-风云足球
-http://121.199.48.54/live1/jsbv1.m3u8?id=fyzq&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-兵器科技
-http://121.199.48.54/live1/jsbv2b.m3u8?id=gfjs&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-兵器科技
-http://121.199.48.54/live1/jsbv1.m3u8?id=gfjs&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-世界地理
-http://121.199.48.54/live1/jsbv2b.m3u8?id=sjdl&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-世界地理
-http://121.199.48.54/live1/jsbv1.m3u8?id=sjdl&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-女性时尚
-http://121.199.48.54/live1/jsbv2b.m3u8?id=nxss&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-女性时尚
-http://121.199.48.54/live1/jsbv1.m3u8?id=nxss&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-央视台球
-http://121.199.48.54/live1/jsbv2b.m3u8?id=ystq&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-央视台球
-http://121.199.48.54/live1/jsbv1.m3u8?id=ystq&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-电视指南
-http://121.199.48.54/live1/jsbv2b.m3u8?id=dszn&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-电视指南
-http://121.199.48.54/live1/jsbv1.m3u8?id=dszn&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-高尔夫网球
-http://121.199.48.54/live1/jsbv2b.m3u8?id=gefwq&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-高尔夫网球
-http://121.199.48.54/live1/jsbv1.m3u8?id=gefwq&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-央视文化精品
-http://121.199.48.54/live1/jsbv2b.m3u8?id=ysjp&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-央视文化精品
-http://121.199.48.54/live1/jsbv1.m3u8?id=ysjp&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-卫生健康
-http://121.199.48.54/live1/jsbv2b.m3u8?id=wsjk&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-卫生健康
-http://121.199.48.54/live1/jsbv1.m3u8?id=wsjk&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/xuexi.m3u8?id=cctv1&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctv1&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-1
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=1&id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-1
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=0&id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://38.75.136.137:82/live2/sxy.m3u8?id=cctv1&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 rtmp://play.kankanlive.com/live/1698234869325962
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://fjwysdb.chinashadt.com:2036/live/3.stream/playlist.m3u8
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-1
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-1/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://play.kankanlive.com/live/1698234869325962.m3u8
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://hebcx.chinashadt.com:2036/live/10003.stream/playlist.m3u8
-#EXTINF:-1 group-title="央视",CCTV-1综合
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
 http://121.199.48.54/live1/jxycfc.m3u8?id=cctv1&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2财经
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视" http-referer="https://vod.cctv.cn/",CCTV-2
+#EXTVLCOPT:http-referrer=https://vod.cctv.cn/
+https://livealiop-finance.cctv.cn/hls/CCTV28bee868714f04ea2af79947bb9b46fc3H/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视" http-referer="https://vod.cctv.cn/",CCTV-2
+#EXTVLCOPT:http-referrer=https://vod.cctv.cn/
+http://121.199.48.54/live1/cctv2.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-2
+#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
+http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
+http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
 http://121.199.48.54/live1/xuexi.m3u8?id=cctv2&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2财经
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctv2&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2财经
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-2
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=1&id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2财经
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-2
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=0&id=cctv2hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2财经
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
 http://38.75.136.137:82/live2/sxy.m3u8?id=cctv2&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-2财经
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
 rtmp://play.kankanlive.com/live/1698234898628961
-#EXTINF:-1 group-title="央视",CCTV-2财经
+#EXTINF:-1 tvg-name="CCTV-2" group-title="央视",CCTV-2
 http://play.kankanlive.com/live/1698234898628961.m3u8
-#EXTINF:-1 group-title="央视",CCTV-3综艺
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv3hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-3
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-3/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-4中文国际
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-4
+#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
+http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
+http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
 http://121.199.48.54/live1/xuexi.m3u8?id=cctv4&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4中文国际
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctv4&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4中文国际
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-4
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=1&id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4中文国际
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-4
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=0&id=cctv4hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-4中文国际
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
 rtmp://play.kankanlive.com/live/1698234936258960
-#EXTINF:-1 group-title="央视",CCTV-4中文国际
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4
 http://play.kankanlive.com/live/1698234936258960.m3u8
-#EXTINF:-1 group-title="央视",CCTV-5体育
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv5hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-5
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-5/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-5体育
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5
 http://hebcx.chinashadt.com:2036/live/10007.stream/playlist.m3u8
-#EXTINF:-1 group-title="央视",CCTV-6电影
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv6hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
 http://121.199.48.54/live1/xuexi.m3u8?id=cctv6&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6电影
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctv6&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-6电影
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-6
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-6/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-7国防军事
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-7
+#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
+http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
+http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
 http://121.199.48.54/live1/xuexi.m3u8?id=cctv7&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7国防军事
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctv7&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7国防军事
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-7
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=1&id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7国防军事
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-7
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=0&id=cctv7hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-7国防军事
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-7
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-7/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-8电视剧
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv8hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8
 http://38.75.136.137:82/live2/sxy.m3u8?id=cctv8&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9纪录
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-9
+#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
+http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
+http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
 rtmp://play.kankanlive.com/live/1698423397390920
-#EXTINF:-1 group-title="央视",CCTV-9纪录
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-9
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=1&id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9纪录
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-9
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=0&id=cctv9hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-9纪录
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-9
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-9/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-9纪录
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9
 http://play.kankanlive.com/live/1698423397390920.m3u8
-#EXTINF:-1 group-title="央视",CCTV-10科教
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-10
+#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
+http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
+http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
 http://121.199.48.54/live1/xuexi.m3u8?id=cctv10&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10科教
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctv10&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10科教
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
 http://38.75.136.137:82/live2/sxy.m3u8?id=cctv10&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10科教
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
 rtmp://play.kankanlive.com/live/1698423445959919
-#EXTINF:-1 group-title="央视",CCTV-10科教
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-10
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=1&id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10科教
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-10
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=0&id=cctv10hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-10科教
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-10
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-10/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-10科教
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
 http://play.kankanlive.com/live/1698423445959919.m3u8
-#EXTINF:-1 group-title="央视",CCTV-11戏曲
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv11hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
 rtmp://play.kankanlive.com/live/1698423476198918
-#EXTINF:-1 group-title="央视",CCTV-11戏曲
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-11
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-11/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-11戏曲
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11
 http://play.kankanlive.com/live/1698423476198918.m3u8
-#EXTINF:-1 group-title="央视",CCTV-12社会与法
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
+http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv12hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
 http://121.199.48.54/live1/xuexi.m3u8?id=cctv12&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12社会与法
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctv12&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-12社会与法
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
 rtmp://play.kankanlive.com/live/1698423511884917
-#EXTINF:-1 group-title="央视",CCTV-12社会与法
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-12
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-12/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-12社会与法
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12
 http://play.kankanlive.com/live/1698423511884917.m3u8
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-13
+#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
+http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
+http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 http://121.199.48.54/live1/xuexi.m3u8?id=cctv13&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctv13&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 https://221.2.36.14/video/s10001-cctv/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 https://60.211.179.171/video/s10001-cctv/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 https://111.17.177.164/video/s10001-cctv/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 http://38.75.136.137:82/live2/sxy.m3u8?id=cctv13&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-13
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=1&id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-13
 #EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
 http://121.199.48.54/live1/cctvxw.m3u8?bt=0&id=cctv13hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 rtmp://play.kankanlive.com/live/1698423543275916
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 https://tvfile.hscmw.cn/live/hsyouxian.m3u8
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 http://fjnhdb.chinashadt.com:2036/live/stream:fjds.stream/playlist.m3u8
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 https://lives.jnnews.tv/video/s10001-cctv/index.m3u8
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-13
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-13/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-13新闻
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13
 http://play.kankanlive.com/live/1698423543275916.m3u8
-#EXTINF:-1 group-title="央视",CCTV-14少儿
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv14hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
 rtmp://play.kankanlive.com/live/1698423575756915
-#EXTINF:-1 group-title="央视",CCTV-14少儿
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-14
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-cctv-14/live.m3u8
-#EXTINF:-1 group-title="央视",CCTV-14少儿
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14
 http://play.kankanlive.com/live/1698423575756915.m3u8
-#EXTINF:-1 group-title="央视",CCTV-15音乐
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv15hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
 rtmp://play.kankanlive.com/live/1698423607826914
-#EXTINF:-1 group-title="央视",CCTV-15音乐
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
 http://play.kankanlive.com/live/1698423607826914.m3u8
-#EXTINF:-1 group-title="央视",CCTV-15音乐
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15
 http://hbhh.chinashadt.com:2111/live/hbhhys.stream/playlist.m3u8
-#EXTINF:-1 group-title="央视",CCTV-17农业农村
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv16hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
+http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv17hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
 http://121.199.48.54/live1/xuexi.m3u8?id=cctv17&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17农业农村
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctv17&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CCTV-17农业农村
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
 rtmp://play.kankanlive.com/live/1698423272597921
-#EXTINF:-1 group-title="央视",CCTV-17农业农村
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17
 http://play.kankanlive.com/live/1698423272597921.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/dsdq.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/zbdq2.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/zbdq1.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/zbdq3.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/zbdq4.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/zbdq5.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/zbdq6.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+
+http://121.199.48.54/live1/zbdq7.m3u8?id=cctv5p&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视" http-referer="https://www.hndyjyfw.gov.cn/",CCTV-5+
+#EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
+http://media.hndyjyfw.gov.cn/live/jz-cctv-5-plus/live.m3u8
+#EXTINF:-1 tvg-name="CCTV-4中文国际欧洲" group-title="央视",CCTV-4中文国际欧洲
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4o&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4中文国际欧洲" group-title="央视",CCTV-4中文国际欧洲
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4o&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4中文国际美洲" group-title="央视",CCTV-4中文国际美洲
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4m&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4中文国际美洲" group-title="央视",CCTV-4中文国际美洲
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4m&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="重温经典" group-title="央视",重温经典
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cwjd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="重温经典" group-title="央视",重温经典
+http://121.199.48.54/live1/dsdq.m3u8?id=cwjd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="重温经典" group-title="央视",重温经典
+http://121.199.48.54/live1/jsbv1.m3u8?id=cwjd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="重温经典" group-title="央视",重温经典
+http://hebcx.chinashadt.com:2036/live/10002.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV16-4K超高清" group-title="央视",CCTV16-4K超高清
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv164k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV16-4K超高清" group-title="央视",CCTV16-4K超高清
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv164k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4K超高清" group-title="央视",CCTV-4K超高清
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4ka&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4K超高清" group-title="央视",CCTV-4K超高清
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4K超高清" group-title="央视",CCTV-4K超高清
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4ka&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4K超高清" group-title="央视",CCTV-4K超高清
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4K超高清" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-4K超高清
+#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
+http://121.199.48.54/live1/cctvxw.m3u8?bt=2&id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4K超高清" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-4K超高清
+#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
+http://121.199.48.54/live1/cctvxw.m3u8?bt=1&id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4K超高清" group-title="央视" http-referer="https://m-live.cctvnews.cctv.com/",CCTV-4K超高清
+#EXTVLCOPT:http-referrer=https://m-live.cctvnews.cctv.com/
+http://121.199.48.54/live1/cctvxw.m3u8?bt=0&id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-4K超高清" group-title="央视",CCTV-4K超高清
+http://38.75.136.137:82/live2/cctvxw.m3u8?bt=2&id=cctv4k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8K超高清" group-title="央视",CCTV-8K超高清
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv8k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-8K超高清" group-title="央视",CCTV-8K超高清
+http://121.199.48.54/live1/jsbv1.m3u8?id=cctv8k&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视",CCTV-怀旧剧场
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hjjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视",CCTV-怀旧剧场
+http://121.199.48.54/live1/jsbv1.m3u8?id=hjjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-第一剧场" group-title="央视",CCTV-第一剧场
+http://121.199.48.54/live1/jsbv2b.m3u8?id=dyjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-第一剧场" group-title="央视",CCTV-第一剧场
+http://121.199.48.54/live1/jsbv1.m3u8?id=dyjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-风云剧场" group-title="央视",CCTV-风云剧场
+http://121.199.48.54/live1/jsbv2b.m3u8?id=fyjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-风云剧场" group-title="央视",CCTV-风云剧场
+http://121.199.48.54/live1/jsbv1.m3u8?id=fyjc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-风云音乐" group-title="央视",CCTV-风云音乐
+http://121.199.48.54/live1/jsbv2b.m3u8?id=fyyy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-风云音乐" group-title="央视",CCTV-风云音乐
+http://121.199.48.54/live1/jsbv1.m3u8?id=fyyy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-风云足球" group-title="央视",CCTV-风云足球
+http://121.199.48.54/live1/jsbv2b.m3u8?id=fyzq&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-风云足球" group-title="央视",CCTV-风云足球
+http://121.199.48.54/live1/jsbv1.m3u8?id=fyzq&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-兵器科技" group-title="央视",CCTV-兵器科技
+http://121.199.48.54/live1/jsbv2b.m3u8?id=gfjs&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-兵器科技" group-title="央视",CCTV-兵器科技
+http://121.199.48.54/live1/jsbv1.m3u8?id=gfjs&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-世界地理" group-title="央视",CCTV-世界地理
+http://121.199.48.54/live1/jsbv2b.m3u8?id=sjdl&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-世界地理" group-title="央视",CCTV-世界地理
+http://121.199.48.54/live1/jsbv1.m3u8?id=sjdl&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-女性时尚" group-title="央视",CCTV-女性时尚
+http://121.199.48.54/live1/jsbv2b.m3u8?id=nxss&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-女性时尚" group-title="央视",CCTV-女性时尚
+http://121.199.48.54/live1/jsbv1.m3u8?id=nxss&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-央视台球" group-title="央视",CCTV-央视台球
+http://121.199.48.54/live1/jsbv2b.m3u8?id=ystq&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-央视台球" group-title="央视",CCTV-央视台球
+http://121.199.48.54/live1/jsbv1.m3u8?id=ystq&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-电视指南" group-title="央视",CCTV-电视指南
+http://121.199.48.54/live1/jsbv2b.m3u8?id=dszn&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-电视指南" group-title="央视",CCTV-电视指南
+http://121.199.48.54/live1/jsbv1.m3u8?id=dszn&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-高尔夫网球" group-title="央视",CCTV-高尔夫网球
+http://121.199.48.54/live1/jsbv2b.m3u8?id=gefwq&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-高尔夫网球" group-title="央视",CCTV-高尔夫网球
+http://121.199.48.54/live1/jsbv1.m3u8?id=gefwq&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-央视文化精品" group-title="央视",CCTV-央视文化精品
+http://121.199.48.54/live1/jsbv2b.m3u8?id=ysjp&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-央视文化精品" group-title="央视",CCTV-央视文化精品
+http://121.199.48.54/live1/jsbv1.m3u8?id=ysjp&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-卫生健康" group-title="央视",CCTV-卫生健康
+http://121.199.48.54/live1/jsbv2b.m3u8?id=wsjk&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CCTV-卫生健康" group-title="央视",CCTV-卫生健康
+http://121.199.48.54/live1/jsbv1.m3u8?id=wsjk&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbcd/playlist.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbhd/playlist.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-liveali.cgtn.com/hls/yypdyyctzb/playlist.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-livews.cgtn.com/hls/yypdyyctzbhd/playlist.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-livews.cgtn.com/hls/yypdyyctzb/playlist.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-livetx.cgtn.com/hls/yypdyyctzb/playlist.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 http://121.199.48.54/live1/xuexi.m3u8?id=cctvnews&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-livebkali.cgtn.com/live/encgtn_1.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 http://121.199.48.54/live1/xuexi1.m3u8?id=cctvnews&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 https://english-livebkali.cgtn.com/live/encgtn_2.m3u8
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 rtmp://play.kankanlive.com/live/1698423645566913
-#EXTINF:-1 group-title="央视",CGTN
+#EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN
 http://play.kankanlive.com/live/1698423645566913.m3u8
-#EXTINF:-1 group-title="央视",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="央视",CGTN纪录
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
-#EXTINF:-1 group-title="央视",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="央视",CGTN纪录
 https://english-liveali.cgtn.com/hls/yypdjlctzb/yypdjlctzbcd/playlist.m3u8
-#EXTINF:-1 group-title="央视",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="央视",CGTN纪录
 https://english-liveali.cgtn.com/hls/yypdjlctzb/yypdjlctzbhd/playlist.m3u8
-#EXTINF:-1 group-title="央视",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="央视",CGTN纪录
 https://english-liveali.cgtn.com/hls/yypdjlctzb/playlist.m3u8
-#EXTINF:-1 group-title="央视",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="央视",CGTN纪录
 https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8
-#EXTINF:-1 group-title="央视",CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="央视",CGTN纪录
 https://english-livebkali.cgtn.com/live/doccgtn_2.m3u8
-#EXTINF:-1 group-title="央视",CGTN法语
+#EXTINF:-1 tvg-name="CGTN法语" group-title="央视",CGTN法语
 http://121.199.48.54/live1/cgtn.m3u8?id=cctvf&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CGTN西班牙语
+#EXTINF:-1 tvg-name="CGTN西班牙语" group-title="央视",CGTN西班牙语
 http://121.199.48.54/live1/cgtn.m3u8?id=cctve&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CGTN阿拉伯语
+#EXTINF:-1 tvg-name="CGTN阿拉伯语" group-title="央视",CGTN阿拉伯语
 http://121.199.48.54/live1/cgtn.m3u8?id=cctva&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CGTN俄罗斯语
+#EXTINF:-1 tvg-name="CGTN俄罗斯语" group-title="央视",CGTN俄罗斯语
 http://121.199.48.54/live1/cgtn.m3u8?id=cctvr&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中央新影-老故事
+#EXTINF:-1 tvg-name="中央新影-老故事" group-title="央视",中央新影-老故事
 http://121.199.48.54/live1/jsbv2b.m3u8?id=lgs&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中央新影-老故事
+#EXTINF:-1 tvg-name="中央新影-老故事" group-title="央视",中央新影-老故事
 http://121.199.48.54/live1/jsbv1.m3u8?id=lgs&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中央新影-中学生
+#EXTINF:-1 tvg-name="中央新影-中学生" group-title="央视",中央新影-中学生
 http://121.199.48.54/live1/jsbv2b.m3u8?id=zxs&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中央新影-中学生
+#EXTINF:-1 tvg-name="中央新影-中学生" group-title="央视",中央新影-中学生
 http://121.199.48.54/live1/jsbv1.m3u8?id=zxs&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中央新影-中学生
+#EXTINF:-1 tvg-name="中央新影-中学生" group-title="央视",中央新影-中学生
 http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
-#EXTINF:-1 group-title="央视",中央新影-发现之旅
+#EXTINF:-1 tvg-name="中央新影-发现之旅" group-title="央视",中央新影-发现之旅
 http://121.199.48.54/live1/jsbv2b.m3u8?id=fxzl&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中央新影-发现之旅
+#EXTINF:-1 tvg-name="中央新影-发现之旅" group-title="央视",中央新影-发现之旅
 http://121.199.48.54/live1/jsbv1.m3u8?id=fxzl&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育1HD
+#EXTINF:-1 tvg-name="中国教育1HD" group-title="央视",中国教育1HD
 http://121.199.48.54/live1/jsbv2b.m3u8?id=cetv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育1HD
+#EXTINF:-1 tvg-name="中国教育1HD" group-title="央视",中国教育1HD
 http://121.199.48.54/live1/jsbv1.m3u8?id=cetv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育1
+#EXTINF:-1 tvg-name="中国教育1" group-title="央视",中国教育1
 http://121.199.48.54/live1/xuexi1.m3u8?id=cetv1&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育1
+#EXTINF:-1 tvg-name="中国教育1" group-title="央视",中国教育1
 http://121.199.48.54/live1/xuexi.m3u8?id=cetv1&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育1
+#EXTINF:-1 tvg-name="中国教育1" group-title="央视",中国教育1
 https://hlscdn.liangtv.cn/live/49ca2ef8d65c43259c47156cfbede55e/0d5dff949c4648ddb5f2e2e9ebfd011b.m3u8
-#EXTINF:-1 group-title="央视",中国教育1
+#EXTINF:-1 tvg-name="中国教育1" group-title="央视",中国教育1
 http://tv05.tsytv.com.cn/liveho/CETV-1.stream/playlist.m3u8
-#EXTINF:-1 group-title="央视",中国教育2
+#EXTINF:-1 tvg-name="中国教育2" group-title="央视",中国教育2
 http://121.199.48.54/live1/jsbv2b.m3u8?id=cetv2&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育2
+#EXTINF:-1 tvg-name="中国教育2" group-title="央视",中国教育2
 http://121.199.48.54/live1/jsbv1.m3u8?id=cetv2&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育2
+#EXTINF:-1 tvg-name="中国教育2" group-title="央视",中国教育2
 https://hlscdn.liangtv.cn/live/fe27f2056c0c41439a598b4fc6f1c580/705c05d0f8df4a42b6be8f0ae8a85d6a.m3u8
-#EXTINF:-1 group-title="央视",中国教育3
+#EXTINF:-1 tvg-name="中国教育3" group-title="央视",中国教育3
 http://121.199.48.54/live1/jsbv2b.m3u8?id=cetv3&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育3
+#EXTINF:-1 tvg-name="中国教育3" group-title="央视",中国教育3
 http://121.199.48.54/live1/jsbv1.m3u8?id=cetv3&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育4
+#EXTINF:-1 tvg-name="中国教育4" group-title="央视",中国教育4
 http://121.199.48.54/live1/jsbv2b.m3u8?id=cetv4&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育4
+#EXTINF:-1 tvg-name="中国教育4" group-title="央视",中国教育4
 http://121.199.48.54/live1/jsbv1.m3u8?id=cetv4&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国教育4
+#EXTINF:-1 tvg-name="中国教育4" group-title="央视",中国教育4
 https://hlscdn.liangtv.cn/live/343e872aba6d4096a14f2c675e698528/a65bdcf36db94eda8cb5ce02e1395f2a.m3u8
-#EXTINF:-1 group-title="央视",早期教育
+#EXTINF:-1 tvg-name="早期教育" group-title="央视",早期教育
 http://121.199.48.54/live1/jsbv2b.m3u8?id=zqjy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",早期教育
+#EXTINF:-1 tvg-name="早期教育" group-title="央视",早期教育
 http://121.199.48.54/live1/jsbv1.m3u8?id=zqjy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国天气
+#EXTINF:-1 tvg-name="中国天气" group-title="央视",中国天气
 http://121.199.48.54/live1/jsbv2b.m3u8?id=zgqx&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",中国天气
+#EXTINF:-1 tvg-name="中国天气" group-title="央视",中国天气
 http://121.199.48.54/live1/jsbv1.m3u8?id=zgqx&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",睛彩竞技
+#EXTINF:-1 tvg-name="睛彩竞技" group-title="央视",睛彩竞技
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jcjj&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",睛彩竞技
+#EXTINF:-1 tvg-name="睛彩竞技" group-title="央视",睛彩竞技
 http://121.199.48.54/live1/jsbv1.m3u8?id=jcjj&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",睛彩篮球
+#EXTINF:-1 tvg-name="睛彩篮球" group-title="央视",睛彩篮球
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jclq&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",睛彩篮球
+#EXTINF:-1 tvg-name="睛彩篮球" group-title="央视",睛彩篮球
 http://121.199.48.54/live1/jsbv1.m3u8?id=jclq&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",睛彩青少
+#EXTINF:-1 tvg-name="睛彩青少" group-title="央视",睛彩青少
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jcqs&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",睛彩青少
+#EXTINF:-1 tvg-name="睛彩青少" group-title="央视",睛彩青少
 http://121.199.48.54/live1/jsbv1.m3u8?id=jcqs&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",睛彩广场舞
+#EXTINF:-1 tvg-name="睛彩广场舞" group-title="央视",睛彩广场舞
 http://121.199.48.54/live1/jsbv2b.m3u8?id=jcgcw&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",睛彩广场舞
+#EXTINF:-1 tvg-name="睛彩广场舞" group-title="央视",睛彩广场舞
 http://121.199.48.54/live1/jsbv1.m3u8?id=jcgcw&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CHC动作电影
+#EXTINF:-1 tvg-name="CHC动作电影" group-title="央视",CHC动作电影
 http://121.199.48.54/live1/jsbv2b.m3u8?id=chcdz&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CHC动作电影
+#EXTINF:-1 tvg-name="CHC动作电影" group-title="央视",CHC动作电影
 http://121.199.48.54/live1/jsbv1.m3u8?id=chcdz&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CHC影迷电影
+#EXTINF:-1 tvg-name="CHC影迷电影" group-title="央视",CHC影迷电影
 http://121.199.48.54/live1/jsbv2b.m3u8?id=chchd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CHC影迷电影
+#EXTINF:-1 tvg-name="CHC影迷电影" group-title="央视",CHC影迷电影
 http://121.199.48.54/live1/jsbv1.m3u8?id=chchd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CHC家庭影院
+#EXTINF:-1 tvg-name="CHC家庭影院" group-title="央视",CHC家庭影院
 http://121.199.48.54/live1/jsbv2b.m3u8?id=chcjt&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="央视",CHC家庭影院
+#EXTINF:-1 tvg-name="CHC家庭影院" group-title="央视",CHC家庭影院
 http://121.199.48.54/live1/jsbv1.m3u8?id=chcjt&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="成龙电影" group-title="轮播",成龙电影
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lbcl&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="成龙电影" group-title="轮播",成龙电影
+http://121.199.48.54/live1/dsdq.m3u8?id=lbcl&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="成龙电影" group-title="轮播",成龙电影
+http://121.199.48.54/live1/jsbv1.m3u8?id=lbcl&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="林正英影院" group-title="轮播",林正英影院
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lblzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="林正英影院" group-title="轮播",林正英影院
+http://121.199.48.54/live1/dsdq.m3u8?id=lblzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="林正英影院" group-title="轮播",林正英影院
+http://121.199.48.54/live1/jsbv1.m3u8?id=lblzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="周润发电影" group-title="轮播",周润发电影
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lbzrf&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="周润发电影" group-title="轮播",周润发电影
+http://121.199.48.54/live1/dsdq.m3u8?id=lbzrf&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="周润发电影" group-title="轮播",周润发电影
+http://121.199.48.54/live1/jsbv1.m3u8?id=lbzrf&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="周星驰电影" group-title="轮播",周星驰电影
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lbzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="周星驰电影" group-title="轮播",周星驰电影
+http://121.199.48.54/live1/dsdq.m3u8?id=lbzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="周星驰电影" group-title="轮播",周星驰电影
+http://121.199.48.54/live1/jsbv1.m3u8?id=lbzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏电影" group-title="轮播",邵氏电影
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lbssdy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏电影" group-title="轮播",邵氏电影
+http://121.199.48.54/live1/dsdq.m3u8?id=lbssdy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏电影" group-title="轮播",邵氏电影
+http://121.199.48.54/live1/jsbv1.m3u8?id=lbssdy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏动作" group-title="轮播",邵氏动作
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lbssdz&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏动作" group-title="轮播",邵氏动作
+http://121.199.48.54/live1/dsdq.m3u8?id=lbssdz&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏动作" group-title="轮播",邵氏动作
+http://121.199.48.54/live1/jsbv1.m3u8?id=lbssdz&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏武侠" group-title="轮播",邵氏武侠
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lbsswx&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏武侠" group-title="轮播",邵氏武侠
+http://121.199.48.54/live1/dsdq.m3u8?id=lbsswx&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏武侠" group-title="轮播",邵氏武侠
+http://121.199.48.54/live1/jsbv1.m3u8?id=lbsswx&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏喜剧" group-title="轮播",邵氏喜剧
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lbssxj&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏喜剧" group-title="轮播",邵氏喜剧
+http://121.199.48.54/live1/dsdq.m3u8?id=lbssxj&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="邵氏喜剧" group-title="轮播",邵氏喜剧
+http://121.199.48.54/live1/jsbv1.m3u8?id=lbssxj&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="周星驰" group-title="轮播",周星驰
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hyzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="周星驰" group-title="轮播",周星驰
+http://121.199.48.54/live1/jsbv1.m3u8?id=hyzxc&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="林正英" group-title="轮播",林正英
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hylzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="林正英" group-title="轮播",林正英
+http://121.199.48.54/live1/jsbv1.m3u8?id=hylzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="陈翔六点半" group-title="轮播",陈翔六点半
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hycxldb&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="陈翔六点半" group-title="轮播",陈翔六点半
+http://121.199.48.54/live1/jsbv1.m3u8?id=hycxldb&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/jsbv2b.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/dsdq.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/zbdq2.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/zbdq1.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/zbdq3.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/zbdq4.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/zbdq5.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/jsbv1.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/zbdq6.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://121.199.48.54/live1/zbdq7.m3u8?id=hnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视HD
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视" http-user-agent="Mozilla",湖南卫视
 #EXTVLCOPT:http-user-agent=Mozilla
 http://121.199.48.54/live1/hoge.m3u8?ip=hnldtv&id=11&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-#EXTVLCOPT:http-referrer=https://live.jstv.com/
-http://121.199.48.54/live1/jstv2.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-#EXTVLCOPT:http-referrer=https://live.jstv.com/
-http://121.199.48.54/live1/jstv1.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://38.75.136.137:82/live2/jstv.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://38.75.136.137:82/live2/jsqx1.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视HD
-http://38.75.136.137:82/live2/jsqx.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zjtv1.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-https://play-qukan.cztv.com/live/1746687468244305.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zjtv.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视HD
-http://121.199.48.54/live1/zjtv2.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/dsdq.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://38.75.136.137:82/live2/gdtv.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",北京卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=bjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",北京卫视HD
-http://38.75.136.137:82/live2/btv.m3u8?id=bjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",北京卫视HD
-http://121.199.48.54/live1/dsdq.m3u8?id=bjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",北京卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=bjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",天津卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=tjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",天津卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=tjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山东卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=sdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山东卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=sdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖北卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hbwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖北卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=hbwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖北卫视HD
-#EXTVLCOPT:http-referrer=https://m.hbtv.com.cn/
-http://38.75.136.137:82/live2/hbtv.m3u8?id=hbwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",黑龙江卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hljwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",黑龙江卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=hljwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",黑龙江卫视HD
-https://idclive.hljtv.com:4430/live/hljws_own.m3u8
-#EXTINF:-1 group-title="卫视",河北卫视HD
-http://121.199.48.54/live1/hetv.m3u8?id=hews&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河北卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hewshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河北卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=hewshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://121.199.48.54/live1/zbdq2.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://121.199.48.54/live1/zbdq1.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://121.199.48.54/live1/zbdq3.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://121.199.48.54/live1/zbdq4.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://121.199.48.54/live1/zbdq5.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://121.199.48.54/live1/zbdq6.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://121.199.48.54/live1/zbdq7.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视HD
-http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",辽宁卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",辽宁卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=lnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东南卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=dnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东南卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=dnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东南卫视HD
-http://121.199.48.54/live1/fjtv.m3u8?id=dnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江西卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江西卫视HD
-http://38.75.136.137:82/live2/jxtv.m3u8?id=jxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江西卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=jxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",重庆卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=cqwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",重庆卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=cqwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",四川卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=scwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",四川卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=scwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广西卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=gxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广西卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=gxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广西卫视HD
-rtmp://live.gxrb.com.cn/tv/gxtvlive03
-#EXTINF:-1 group-title="卫视",广西卫视HD
-https://live.gxrb.com.cn/tv/gxtvlive03/index.m3u8&kdsplayer=media
-#EXTINF:-1 group-title="卫视",广西卫视HD
-http://222.216.111.82:8088/flv0
-#EXTINF:-1 group-title="卫视",云南卫视HD
-#EXTVLCOPT:http-referrer=https://www.yntv.cn/
-http://121.199.48.54/live1/yntv.m3u8?id=ynws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",云南卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=ynwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",云南卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=ynwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",云南卫视HD
-#EXTVLCOPT:http-referrer=http://cloudxyapi.yntv.net/
-https://hwapi.yntv.net/62hdvf/nqyn7w.m3u8
-#EXTINF:-1 group-title="卫视",河南卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hawshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河南卫视HD
-http://121.199.48.54/live1/hatv.m3u8?id=hawshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河南卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=hawshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",陕西卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=snwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",陕西卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=snwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",贵州卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=gzwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",贵州卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=gzwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",吉林卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jlwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",吉林卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=jlwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",吉林卫视HD
-http://38.75.136.137:82/live2/jltv.m3u8?id=jlwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",海南卫视HD
-http://121.199.48.54/live1/hitv.m3u8?id=lyws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",海南卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lywshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",甘肃卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=gswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",甘肃卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=gswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山西卫视HD
-http://121.199.48.54/live1/jsbv2b.m3u8?id=sxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山西卫视HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-http://121.199.48.54/live1/sxtv.m3u8?id=sxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山西卫视HD
-http://121.199.48.54/live1/jsbv1.m3u8?id=sxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖南卫视
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视" http-referer="https://www.hndyjyfw.gov.cn/",湖南卫视
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-hunanweishi-gq/live.m3u8
-#EXTINF:-1 group-title="卫视",江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视" http-referer="https://live.jstv.com/",江苏卫视
+#EXTVLCOPT:http-referrer=https://live.jstv.com/
+http://121.199.48.54/live1/jstv2.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视" http-referer="https://live.jstv.com/",江苏卫视
+#EXTVLCOPT:http-referrer=https://live.jstv.com/
+http://121.199.48.54/live1/jstv1.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://121.199.48.54/live1/zbdq2.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://121.199.48.54/live1/zbdq1.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://121.199.48.54/live1/zbdq3.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://121.199.48.54/live1/zbdq4.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://121.199.48.54/live1/zbdq5.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://38.75.136.137:82/live2/jstv.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://121.199.48.54/live1/zbdq6.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://121.199.48.54/live1/zbdq7.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://38.75.136.137:82/live2/jsqx1.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://38.75.136.137:82/live2/jsqx.m3u8?id=jswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=jsws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=jsws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视" http-referer="https://www.hndyjyfw.gov.cn/",江苏卫视
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-jiangsuweishi-gq/live.m3u8
-#EXTINF:-1 group-title="卫视",江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
 http://hebcx.chinashadt.com:2036/live/10006.stream/playlist.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zjtv1.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+https://play-qukan.cztv.com/live/1746687468244305.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zbdq2.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zbdq1.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zbdq3.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zbdq4.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zbdq5.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zbdq6.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zbdq7.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zjtv.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://121.199.48.54/live1/zjtv2.m3u8?id=zjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
 http://121.199.48.54/live1/zjtv1.m3u8?id=zjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=zjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=zjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
 https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
 http://121.199.48.54/live1/zjtv.m3u8?id=zjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视" http-referer="https://www.hndyjyfw.gov.cn/",浙江卫视
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-zhejiangweishi/live.m3u8
-#EXTINF:-1 group-title="卫视",东方卫视
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/dsdq.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/zbdq2.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/zbdq1.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/zbdq3.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/zbdq4.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/zbdq5.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/zbdq6.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://121.199.48.54/live1/zbdq7.m3u8?id=dfwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=dfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=dfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",东方卫视
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视" http-referer="https://www.hndyjyfw.gov.cn/",东方卫视
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-shanghaiweishi-gq/live.m3u8
-#EXTINF:-1 group-title="卫视",广东卫视
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://38.75.136.137:82/live2/gdtv.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://121.199.48.54/live1/zbdq2.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://121.199.48.54/live1/zbdq1.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://121.199.48.54/live1/zbdq3.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://121.199.48.54/live1/zbdq4.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://121.199.48.54/live1/zbdq5.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://121.199.48.54/live1/zbdq6.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://121.199.48.54/live1/zbdq7.m3u8?id=gdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
 http://38.75.136.137:82/live2/gdtv.m3u8?id=gdws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=gdws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广东卫视
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=gdws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://121.199.48.54/live1/zbdq2.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://121.199.48.54/live1/zbdq1.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://121.199.48.54/live1/zbdq3.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://121.199.48.54/live1/zbdq4.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://121.199.48.54/live1/zbdq5.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://121.199.48.54/live1/zbdq6.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://121.199.48.54/live1/zbdq7.m3u8?id=szwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=szws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=szws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",深圳卫视
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视" http-referer="https://www.hndyjyfw.gov.cn/",深圳卫视
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-shenzhenweishi/live.m3u8
-#EXTINF:-1 group-title="卫视",北京卫视
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=bjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
+http://38.75.136.137:82/live2/btv.m3u8?id=bjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
+http://121.199.48.54/live1/dsdq.m3u8?id=bjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=bjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=bjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",北京卫视
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=bjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",北京卫视
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视" http-referer="https://www.hndyjyfw.gov.cn/",北京卫视
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-beijingweishi/live.m3u8
-#EXTINF:-1 group-title="卫视",天津卫视
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=tjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=tjwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=tjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",天津卫视
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=tjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=sdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=sdwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=sdws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
 http://121.199.48.54/live1/sdxw.m3u8?id=sdws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=sdws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
 http://221.2.36.14/video/s10001-SDTV/index.m3u8
-#EXTINF:-1 group-title="卫视",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
 http://60.211.179.171/video/s10001-SDTV/index.m3u8
-#EXTINF:-1 group-title="卫视",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
 http://111.17.177.164/video/s10001-SDTV/index.m3u8
-#EXTINF:-1 group-title="卫视",山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
 http://lives.jnnews.tv/video/s10001-SDTV/index.m3u8
-#EXTINF:-1 group-title="卫视",湖北卫视
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hbwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=hbwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视" http-referer="https://m.hbtv.com.cn/",湖北卫视
+#EXTVLCOPT:http-referrer=https://m.hbtv.com.cn/
+http://38.75.136.137:82/live2/hbtv.m3u8?id=hbwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=hbws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",湖北卫视
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=hbws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河北卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=hews&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河北卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=hews&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河北卫视
-http://tvnew.lnshw.com.cn:58123/live/lntv2.m3u8
-#EXTINF:-1 group-title="卫视",河北卫视
-http://hbwq.chinashadt.com:2035/live/stream:hbws.stream/playlist.m3u8
-#EXTINF:-1 group-title="卫视",贵州卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=gzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",贵州卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=gzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",贵州卫视
-https://qnhi-hls.gzstv.com/livegztv-hi/CH01_hd.m3u8
-#EXTINF:-1 group-title="卫视",贵州卫视
-#EXTVLCOPT:http-referrer=https://www.gzstv.com/
-http://121.199.48.54/live1/gztv.m3u8?id=gzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hljwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=hljwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
+https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=hljws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=hljws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",大湾区卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",大湾区卫视
-http://38.75.136.137:82/live2/gdtv.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",大湾区卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=nfwsitv&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",大湾区卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",大湾区卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",大湾区卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",大湾区卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=nfwsitv&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",大湾区卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=nfwsa&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",大湾区卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=nfwsa&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山西卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=sxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山西卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=sxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",山西卫视
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-http://121.199.48.54/live1/tidenew.m3u8?id=sxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",辽宁卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=lnws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",辽宁卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=lnws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+http://121.199.48.54/live1/hetv.m3u8?id=hews&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hewshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=hewshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=hews&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=hews&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+http://tvnew.lnshw.com.cn:58123/live/lntv2.m3u8
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+http://hbwq.chinashadt.com:2035/live/stream:hbws.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://121.199.48.54/live1/zbdq2.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://121.199.48.54/live1/zbdq1.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://121.199.48.54/live1/zbdq3.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://121.199.48.54/live1/zbdq4.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://121.199.48.54/live1/zbdq5.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://121.199.48.54/live1/zbdq6.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://121.199.48.54/live1/zbdq7.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=ahws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=ahws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安徽卫视
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视" http-referer="https://www.hndyjyfw.gov.cn/",安徽卫视
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-anhuiweishi-gq/live.m3u8
-#EXTINF:-1 group-title="卫视",东南卫视
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=lnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=lnws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=lnws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=dnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=dnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
+http://121.199.48.54/live1/fjtv.m3u8?id=dnwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
 http://121.199.48.54/live1/fjtv.m3u8?id=dnws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",青海卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",青海卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",青海卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",青海卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",青海卫视
-http://121.199.48.54/live1/qhtv.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",云南卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=ynws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",云南卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=ynws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",云南卫视
-https://zhzt.edehong.com:8001/srs1/live/2557455.flv
-#EXTINF:-1 group-title="卫视",江西卫视
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
+http://38.75.136.137:82/live2/jxtv.m3u8?id=jxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=jxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=jxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",江西卫视
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=jxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河南卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=haws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河南卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=haws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",河南卫视
-http://hnqf.chinashadt.com:2036/live/2.stream/playlist.m3u8
-#EXTINF:-1 group-title="卫视",河南卫视
-#EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
-http://media.hndyjyfw.gov.cn/live/jz-hnweishi/live.m3u8
-#EXTINF:-1 group-title="卫视",陕西卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=snws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",陕西卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=snws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",吉林卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=jlws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",吉林卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=jlws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",吉林卫视
-http://121.199.48.54/live1/hoge.m3u8?ip=jltv&id=351&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广西卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=gxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广西卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=gxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",广西卫视
-rtmp://live.gxrb.com.cn/hls/a23
-#EXTINF:-1 group-title="卫视",西藏卫视
-http://121.199.48.54/live1/xztv.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",西藏卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",西藏卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",西藏卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",西藏卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",内蒙古卫视
-http://38.75.136.137:82/live2/nmtv.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",内蒙古卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",内蒙古卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",内蒙古卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",内蒙古卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",内蒙古卫视
-https://livestream-bt.nmtv.cn/nmtv/3208526general.m3u8?txSecret=eb5a3102dd5406c7ffeddf560b024952&txTime=76B2F9A0
-#EXTINF:-1 group-title="卫视",四川卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=scws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",四川卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=scws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",宁夏卫视
-https://hls.nxhhy.cn/live/nxws1M.m3u8
-#EXTINF:-1 group-title="卫视",宁夏卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=nxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",宁夏卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=nxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",宁夏卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=nxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",宁夏卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=nxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",甘肃卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=gsws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",甘肃卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=gsws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",甘肃卫视
-rtmp://liveout.gstv.com.cn/skt649/1ef20o
-#EXTINF:-1 group-title="卫视",甘肃卫视
-https://live.gstv.com.cn/live/oxfhvoy.m3u8
-#EXTINF:-1 group-title="卫视",甘肃卫视
-#EXTVLCOPT:http-referrer=https://www.gstv.com.cn/zxc.jhtml
-https://hls.gstv.com.cn/skt649/1ef20o.m3u8
-#EXTINF:-1 group-title="卫视",重庆卫视
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=cqwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=cqwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视" http-referer="https://www.hndyjyfw.gov.cn/",重庆卫视
 #EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
 http://media.hndyjyfw.gov.cn/live/jz-chongqingweishi/live.m3u8
-#EXTINF:-1 group-title="卫视",新疆卫视
-http://121.199.48.54/live1/xjtv.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",新疆卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",新疆卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",新疆卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",新疆卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",海南卫视
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=scwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=scwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=scws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=scws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=gxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=gxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+rtmp://live.gxrb.com.cn/tv/gxtvlive03
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+https://live.gxrb.com.cn/tv/gxtvlive03/index.m3u8&kdsplayer=media
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+http://222.216.111.82:8088/flv0
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=gxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=gxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+rtmp://live.gxrb.com.cn/hls/a23
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视" http-referer="https://www.yntv.cn/",云南卫视
+#EXTVLCOPT:http-referrer=https://www.yntv.cn/
+http://121.199.48.54/live1/yntv.m3u8?id=ynws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=ynwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=ynwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视" http-referer="http://cloudxyapi.yntv.net/",云南卫视
+#EXTVLCOPT:http-referrer=http://cloudxyapi.yntv.net/
+https://hwapi.yntv.net/62hdvf/nqyn7w.m3u8
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=ynws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=ynws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
+https://zhzt.edehong.com:8001/srs1/live/2557455.flv
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hawshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://121.199.48.54/live1/hatv.m3u8?id=hawshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=hawshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=haws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=haws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://hnqf.chinashadt.com:2036/live/2.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视" http-referer="https://www.hndyjyfw.gov.cn/",河南卫视
+#EXTVLCOPT:http-referrer=https://www.hndyjyfw.gov.cn/
+http://media.hndyjyfw.gov.cn/live/jz-hnweishi/live.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=snwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=snwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=snws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=snws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=gzwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=gzwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=gzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=gzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
+https://qnhi-hls.gzstv.com/livegztv-hi/CH01_hd.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视" http-referer="https://www.gzstv.com/",贵州卫视
+#EXTVLCOPT:http-referrer=https://www.gzstv.com/
+http://121.199.48.54/live1/gztv.m3u8?id=gzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jlwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=jlwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://38.75.136.137:82/live2/jltv.m3u8?id=jlwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=jlws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=jlws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://121.199.48.54/live1/hoge.m3u8?ip=jltv&id=351&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
+http://121.199.48.54/live1/hitv.m3u8?id=lyws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lywshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=lyws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",海南卫视
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=lyws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",海南卫视
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
 http://222.203.241.36:5001/nn_live.m3u8?id=sm_hnlyws
-#EXTINF:-1 group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=gswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=gswshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=gsws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=gsws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+rtmp://liveout.gstv.com.cn/skt649/1ef20o
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+https://live.gstv.com.cn/live/oxfhvoy.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视" http-referer="https://www.gstv.com.cn/zxc.jhtml",甘肃卫视
+#EXTVLCOPT:http-referrer=https://www.gstv.com.cn/zxc.jhtml
+https://hls.gstv.com.cn/skt649/1ef20o.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=sxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视" http-user-agent="Mozilla/5.0",山西卫视
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://121.199.48.54/live1/sxtv.m3u8?id=sxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=sxwshd&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=sxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=sxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视" http-user-agent="Mozilla/5.0",山西卫视
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://121.199.48.54/live1/tidenew.m3u8?id=sxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视
+http://38.75.136.137:82/live2/gdtv.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=nfwsitv&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=nfws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=nfwsitv&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=nfwsa&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=nfwsa&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
+http://121.199.48.54/live1/qhtv.m3u8?id=qhws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://121.199.48.54/live1/xztv.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=xzws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+http://38.75.136.137:82/live2/nmtv.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=nmgws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+https://livestream-bt.nmtv.cn/nmtv/3208526general.m3u8?txSecret=eb5a3102dd5406c7ffeddf560b024952&txTime=76B2F9A0
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+https://hls.nxhhy.cn/live/nxws1M.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=nxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=nxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=nxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=nxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://121.199.48.54/live1/xjtv.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://121.199.48.54/live1/jsbv2b.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://121.199.48.54/live1/xuexi1.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://121.199.48.54/live1/jsbv1.m3u8?id=xjws&usign=XbyEAjxPiC2aTN4d5mOwHQ
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视",兵团卫视
 https://liveout.btzx.com.cn/62ds9e/yil08g.m3u8
-#EXTINF:-1 group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视",兵团卫视
 http://121.199.48.54/live1/jsbv2b.m3u8?id=btws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视",兵团卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=btws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视",兵团卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=btws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视",兵团卫视
 http://121.199.48.54/live1/jsbv1.m3u8?id=btws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",厦门卫视
+#EXTINF:-1 tvg-name="厦门卫视" group-title="卫视",厦门卫视
 http://121.199.48.54/live1/jsbv2b.m3u8?id=xmws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",厦门卫视
+#EXTINF:-1 tvg-name="厦门卫视" group-title="卫视",厦门卫视
 http://121.199.48.54/live1/jsbv1.m3u8?id=xmws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",海峡卫视
+#EXTINF:-1 tvg-name="海峡卫视" group-title="卫视",海峡卫视
 http://121.199.48.54/live1/jsbv2b.m3u8?id=hxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",海峡卫视
+#EXTINF:-1 tvg-name="海峡卫视" group-title="卫视",海峡卫视
 http://121.199.48.54/live1/jsbv1.m3u8?id=hxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",海峡卫视
+#EXTINF:-1 tvg-name="海峡卫视" group-title="卫视",海峡卫视
 http://121.199.48.54/live1/fjtv.m3u8?id=hxws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",三沙卫视
+#EXTINF:-1 tvg-name="三沙卫视" group-title="卫视",三沙卫视
 http://121.199.48.54/live1/jsbv2b.m3u8?id=ssws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",三沙卫视
+#EXTINF:-1 tvg-name="三沙卫视" group-title="卫视",三沙卫视
 http://121.199.48.54/live1/jsbv1.m3u8?id=ssws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",三沙卫视
+#EXTINF:-1 tvg-name="三沙卫视" group-title="卫视",三沙卫视
 http://121.199.48.54/live1/hitv.m3u8?id=ssws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",延边卫视
+#EXTINF:-1 tvg-name="延边卫视" group-title="卫视",延边卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=ybws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",延边卫视
+#EXTINF:-1 tvg-name="延边卫视" group-title="卫视",延边卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=ybws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",延边卫视
+#EXTINF:-1 tvg-name="延边卫视" group-title="卫视",延边卫视
 http://stream2.jlntv.cn/jlyb/sd/live.m3u8
-#EXTINF:-1 group-title="卫视",延边卫视
+#EXTINF:-1 tvg-name="延边卫视" group-title="卫视",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 group-title="卫视",康巴卫视
+#EXTINF:-1 tvg-name="康巴卫视" group-title="卫视",康巴卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",康巴卫视
+#EXTINF:-1 tvg-name="康巴卫视" group-title="卫视",康巴卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",康巴卫视
+#EXTINF:-1 tvg-name="康巴卫视" group-title="卫视" http-referer="https://www.kangbatv.com/",康巴卫视
 #EXTVLCOPT:http-referrer=https://www.kangbatv.com/
 http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",内蒙古蒙语
+#EXTINF:-1 tvg-name="内蒙古蒙语" group-title="卫视",内蒙古蒙语
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-#EXTINF:-1 group-title="卫视",内蒙古蒙语
+#EXTINF:-1 tvg-name="内蒙古蒙语" group-title="卫视",内蒙古蒙语
 http://121.199.48.54/live1/xuexi.m3u8?id=nmmy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",内蒙古蒙语
+#EXTINF:-1 tvg-name="内蒙古蒙语" group-title="卫视",内蒙古蒙语
 http://121.199.48.54/live1/xuexi1.m3u8?id=nmmy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",内蒙古蒙语
+#EXTINF:-1 tvg-name="内蒙古蒙语" group-title="卫视",内蒙古蒙语
 http://38.75.136.137:82/live2/nmtv.m3u8?id=nmmy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安多卫视
+#EXTINF:-1 tvg-name="安多卫视" group-title="卫视",安多卫视
 http://121.199.48.54/live1/xuexi1.m3u8?id=qhzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安多卫视
+#EXTINF:-1 tvg-name="安多卫视" group-title="卫视",安多卫视
 http://121.199.48.54/live1/xuexi.m3u8?id=qhzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",安多卫视
+#EXTINF:-1 tvg-name="安多卫视" group-title="卫视",安多卫视
 http://121.199.48.54/live1/qhtv.m3u8?id=qhzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",农林卫视
+#EXTINF:-1 tvg-name="农林卫视" group-title="卫视",农林卫视
 http://121.199.48.54/live1/jsbv2b.m3u8?id=snnl&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",农林卫视
+#EXTINF:-1 tvg-name="农林卫视" group-title="卫视",农林卫视
 http://121.199.48.54/live1/jsbv1.m3u8?id=snnl&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",西藏藏语
+#EXTINF:-1 tvg-name="西藏藏语" group-title="卫视",西藏藏语
 http://121.199.48.54/live1/xztv.m3u8?id=xzzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",西藏藏语
+#EXTINF:-1 tvg-name="西藏藏语" group-title="卫视",西藏藏语
 http://121.199.48.54/live1/xuexi1.m3u8?id=xzzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
-#EXTINF:-1 group-title="卫视",西藏藏语
+#EXTINF:-1 tvg-name="西藏藏语" group-title="卫视",西藏藏语
 http://121.199.48.54/live1/xuexi.m3u8?id=xzzy&usign=XbyEAjxPiC2aTN4d5mOwHQ
