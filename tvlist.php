@@ -1,8 +1,3 @@
-<?php
-// 自动生成于 2026-12-29 20:29:30
-header('Content-Type: text/plain; charset=utf-8');
-echo ltrim(file_get_contents(__FILE__, false, null, __COMPILER_HALT_OFFSET__));
-__halt_compiler();
 央视,#genre#
 CCTV-1HD,http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
 CCTV-1HD,http://121.199.48.54/live1/dsdq.m3u8?id=cctv1hd&usign=XbyEAjxPiC2aTN4d5mOwHQ
